@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MintForecast</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="light-mode">
+    <div class="app">
+      <header>
+        <div class="logo-title">
+          <img src="logo.png" alt="MintForecast Logo" class="logo" />
+          <h1 class="app-title">MintForecast</h1>
+        </div>
+        <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+      </header>
+
+      <div class="search-container">
+        <input type="text" class="search-box" placeholder="Search city..." />
+        <button class="search-button"><i class="fas fa-search"></i></button>
+      </div>
+
+      <main class="weather-card">
+        <div class="location">
+          <div class="city">--</div>
+          <div class="date">--</div>
+        </div>
+        <div class="current">
+          <div class="temp"><span>--</span>°C</div>
+          <div class="weather">Climate conditions: --</div>
+          <div class="details">
+            <p>
+              <i class="fas fa-tint"></i> Humidity:
+              <span class="humidity">--%</span>
+            </p>
+            <p>
+              <i class="fas fa-wind"></i> Wind:
+              <span class="wind">-- km/h</span>
+            </p>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
